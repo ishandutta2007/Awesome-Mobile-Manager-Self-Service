@@ -59,36 +59,36 @@ The global Workforce Management (WFM) market is valued at **$9.7B–$10.6B** in 
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view stargazers.*
 
-- **[Odoo Community HR, Attendance & Planning](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community HR, Attendance & Planning](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP and HR suite offering mobile-responsive manager dashboards for approving timesheets, leave allocations, and expense reports.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Mobile-responsive open-source time-tracking and timesheet approval platform with team oversight and REST APIs for supervisor mobile apps.
 
-- **[Frappe HR (Mobile App & Roster)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (Mobile App & Roster)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   100% open-source HR and payroll software featuring a mobile PWA/app where managers approve leaves, expense claims, and attendance requests and manage shift rosters on the go.
 
-- **[Horilla HR & Horilla Mobile](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR & Horilla Mobile](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 open-source Django HRMS paired with a native Flutter mobile client supporting manager leave approvals, shift allocations, attendance reviews, and team announcements.
 
-- **[shift-scheduler (`robol/shift-scheduler`)](https://github.com/robol/shift-scheduler)** [![GitHub stars](https://img.shields.io/github/stars/robol/shift-scheduler?style=social&color=white)](https://github.com/robol/shift-scheduler/stargazers)  
+- **[shift-scheduler (`robol/shift-scheduler`)](https://github.com/robol/shift-scheduler)** [![GitHub_Stars](https://img.shields.io/github/stars/robol/shift-scheduler?style=social&color=white)](https://github.com/robol/shift-scheduler/stargazers)  
   Constraint-based automated employee shift optimization respecting worker preferences and manager coverage rules.
 
-- **[mern-employee-shift-manager](https://github.com/wiseweb-works/mern-employee-shift-manager)** [![GitHub stars](https://img.shields.io/github/stars/wiseweb-works/mern-employee-shift-manager?style=social&color=white)](https://github.com/wiseweb-works/mern-employee-shift-manager/stargazers)  
+- **[mern-employee-shift-manager](https://github.com/wiseweb-works/mern-employee-shift-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/wiseweb-works/mern-employee-shift-manager?style=social&color=white)](https://github.com/wiseweb-works/mern-employee-shift-manager/stargazers)  
   Full-stack mobile-responsive shift management app built with React 19, ScheduleX drag-and-drop calendars, timezone-aware rosters, and analytics.
 
-- **[ProShift (Android Manager & Staff App)](https://github.com/MonJamp/ProShift)** [![GitHub stars](https://img.shields.io/github/stars/MonJamp/ProShift?style=social&color=white)](https://github.com/MonJamp/ProShift/stargazers)  
+- **[ProShift (Android Manager & Staff App)](https://github.com/MonJamp/ProShift)** [![GitHub_Stars](https://img.shields.io/github/stars/MonJamp/ProShift?style=social&color=white)](https://github.com/MonJamp/ProShift/stargazers)  
   Open-source Android application providing dedicated manager workflows to create/modify shifts, assign staff, and approve or deny shift swaps and time-off requests.
 
-- **[Employee-Attendance (AttendEase)](https://github.com/Konete326/Employee-Attendance)** [![GitHub stars](https://img.shields.io/github/stars/Konete326/Employee-Attendance?style=social&color=white)](https://github.com/Konete326/Employee-Attendance/stargazers)  
+- **[Employee-Attendance (AttendEase)](https://github.com/Konete326/Employee-Attendance)** [![GitHub_Stars](https://img.shields.io/github/stars/Konete326/Employee-Attendance?style=social&color=white)](https://github.com/Konete326/Employee-Attendance/stargazers)  
   Mobile-responsive Next.js workforce portal providing manager dashboards to approve/reject leaves, override attendance, configure geofences, and manage shifts.
 
-- **[HR Flutter App (hrms-workforce-management)](https://github.com/sultan-ul-arefin/hrms-workforce-management)** [![GitHub stars](https://img.shields.io/github/stars/sultan-ul-arefin/hrms-workforce-management?style=social&color=white)](https://github.com/sultan-ul-arefin/hrms-workforce-management/stargazers)  
+- **[HR Flutter App (hrms-workforce-management)](https://github.com/sultan-ul-arefin/hrms-workforce-management)** [![GitHub_Stars](https://img.shields.io/github/stars/sultan-ul-arefin/hrms-workforce-management?style=social&color=white)](https://github.com/sultan-ul-arefin/hrms-workforce-management/stargazers)  
   Cross-platform Flutter mobile workforce application backed by .NET Web APIs with role-based manager controls for leave approvals, attendance oversight, and performance reviews.
 
-- **[HR-Management-and-Geo-Attendance-System](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
+- **[HR-Management-and-Geo-Attendance-System](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub_Stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
   Apache-2.0 Flutter mobile workforce app featuring geofenced location attendance, real-time field worker tracking, and manager push-notification leave approvals.
 
 **Frameworks for building custom systems**: Combine **Frappe HR** or **Horilla HR** with **Flutter / React Native**, **Timefold / OR-Tools** (for automated shift constraint solving), **OpenFGA** (for hierarchical manager-team permissions), and **Firebase Cloud Messaging / WebPush** for real-time mobile approval alerts.
